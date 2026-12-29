@@ -28,6 +28,7 @@ A Flask web application that fetches random quotes from the DummyJSON Quotes API
 ```text
 virtualworks-full-stack-development-task-4/
 |
++-- .gitignore
 +-- README.md
 +-- README.txt
 +-- api_notes.md
@@ -40,9 +41,9 @@ virtualworks-full-stack-development-task-4/
 |   +-- history.png
 |
 +-- starter/
+    +-- .gitignore
     +-- app.py
     +-- requirements.txt
-    +-- .gitignore
     +-- static/
         +-- index.html
         +-- style.css
